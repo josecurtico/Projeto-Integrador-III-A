@@ -1,0 +1,18 @@
+##INFORMAÇOES
+
+HORARIOS|Segunda a sexta: 8h as 18h
+PROCEDIMENTOS|Limpeza - duracao de 1 hora
+PROCEDIMENTOS|Restauracao - duracao de 1 hora
+PROCEDIMENTOS|Clareamento dental misto - duracao de 1 hora
+PROCEDIMENTOS|Implante - cirurgia com duracao media de 2 horas
+ORIENTACOES|LIMPEZA: apos o procedimento, aguardar 30 minutos antes de enxaguar a boca, se alimentar ou beber agua, devido a acao do fluor aplicado no tratamento.
+ORIENTACOES|RESTAURACAO: apos o tratamento, e possivel comer normalmente.
+ORIENTACOES|CLAREAMENTO DENTAL MISTO: evitar alimentos e bebidas com corante, como o cafe. O produto age por 7 dias e sao realizadas 3 sessoes, combinadas com o clareamento caseiro.
+ORIENTACOES|IMPLANTE - ANTES DA CIRURGIA: sao necessarios exames de imagem previos (panoramica e tomografia computadorizada) e exames de sangue especificos, solicitados na anamnese (avaliacao inicial). Estando apto para o procedimento, o paciente tera a data da cirurgia marcada.
+ORIENTACOES|IMPLANTE - APOS A CIRURGIA: usar compressas de gelo nas primeiras 24 horas e manter alimentacao liquida ou pastosa, nada quente.
+ORIENTACOES|IMPLANTE - APOS A CIRURGIA: nao cuspir, nao assoar o nariz, nao abaixar a cabeca, nao ficar no sol e nao fazer atividades fisicas.
+ORIENTACOES|IMPLANTE - PROTESE: de 3 a 4 meses apos a cirurgia, e feita a parte da protese (dente) sobre o implante.
+CONVENIOS|No momento so e realizado atendimento particular
+CONVENIOS|Formas de pagamento: dinheiro, Pix e cartao
+CONTATO|Avenida Santos Dumont, 461 - CENTRO - Uberaba/MG
+CONTATO|Telefone: (34) 99152-7698
